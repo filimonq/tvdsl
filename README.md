@@ -4,3 +4,4 @@
 - [HW02: парсер Funny, AST и диагностика](homeworks/hw02/README.md)
 - [HW03: семантические проверки, типы и вывод типов локальных](homeworks/hw03/README.md)
 - [HW04: промежуточный код, CFG, оптимизации и раскраска](homeworks/hw04/README.md)
+- [HW05: темпоральные свойства и проверка модели в Spin](homeworks/hw05/README.md)
