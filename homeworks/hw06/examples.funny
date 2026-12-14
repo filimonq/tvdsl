@@ -1,0 +1,41 @@
+maximum(a:int, b:int)
+requires true
+returns r:int
+ensures r >= a and r >= b and (r == a or r == b)
+{
+    if (a >= b) {
+        r = a;
+    } else {
+        r = b;
+    }
+}
+
+count(n:int)
+requires n >= 0
+returns r:int
+ensures r == n
+{
+    r = 0;
+    while (r < n)
+    invariant 0 <= r and r <= n
+    {
+        r = r + 1;
+    }
+}
+
+add(a:int, b:int)
+requires b >= 0 and a <= 2147483647 - b
+returns r:int
+ensures r == a + b
+uses i:int
+{
+    r = a;
+    i = 0;
+    while (i < b)
+    invariant b >= 0 and a <= 2147483647 - b
+        and 0 <= i and i <= b and r == a + i
+    {
+        r = r + 1;
+        i = i + 1;
+    }
+}
